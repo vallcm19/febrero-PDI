@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Editar producto</title>
+  <link rel="stylesheet" href="../public/scripts/styles/styles.css">
+</head>
+<body onload="cargarProductoEditar()">
+
+  <h1>Editar producto</h1>
+
+  <form onsubmit="actualizarProducto(event)">
+    <input type="hidden" name="id" id="id">
+    <label>Nombre: <input name="nombre" id="nombre" required></label>
+    <label>Descripción: <input name="descripcion" id="descripcion"></label>
+    <label>Precio: <input type="number" step="0.01" name="precio" id="precio" required></label>
+    <label>Stock: <input type="number" name="stock" id="stock" required></label>
+    <button type="submit">Actualizar</button>
+  </form>
+
+  <a href="../index.html">Volver</a>
+
+  <script src="../public/scripts/app.js"></script>
+</body>
+</html>

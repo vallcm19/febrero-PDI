@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Crear producto</title>
+  <link rel="stylesheet" href="../public/styles/styles.css">
+</head>
+
+<body>
+
+  <h1>Crear producto</h1>
+
+  <form name="formCrear" onsubmit="crearProducto(event); return false;">
+
+    <label>Nombre: <input name="nombre" required></label>
+    <label>Descripción: <input name="descripcion"></label>
+    <label>Precio: <input type="number" step="0.01" name="precio" required></label>
+    <label>Stock: <input type="number" name="stock" required></label>
+    <button type="submit">Guardar</button>
+  </form>
+
+  <a href="../index.html">Volver</a>
+
+  <script src="../public/scripts/app.js"></script>
+</body>
+
+</html>
